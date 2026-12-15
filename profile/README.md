@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iroai-ir/.github/main/profile/iroai-github-avatar.png" width="116" height="116" alt="IrOAI emblem">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iroai-ir/iroai-website/main/brand/iroai-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/iroai-ir/iroai-website/main/brand/iroai-logo.png" width="104" alt="IrOAI emblem">
+  </picture>
 </p>
 
 <h1 align="center">Iran Olympiad of Artificial Intelligence</h1>
